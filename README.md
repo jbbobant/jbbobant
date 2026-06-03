@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a last year engineering master student at CentraleSupélec, specializing in Data Science and particularly interested in computational biology. I have a research experience as a student-researcher in the division of Health Medical Intelligence of the University of Tokyo and I am currently seeking a 4-months research internship starting in april 2026. 
+I am a last year engineering master student at CentraleSupélec, specializing in Data Science and particularly interested in computational biology. I have a research experience as a student-researcher in the division of Health Medical Intelligence of the University of Tokyo and and IMBECU in CONICET, Argentina working on Graph Transformer to model epigenetic interactionsin the context of cancer. 
 
 
 ## 🌐 Socials:
