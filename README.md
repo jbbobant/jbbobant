@@ -1,5 +1,5 @@
 # 💫 About Me
-I'm **Jean-Baptiste (JB) Bobant**, a final-year engineering student at **CentraleSupélec** (Health, Life Sciences & Environment track), currently completing a double degree with the **M2 Mathematics for Life Sciences** at **École Polytechnique / Université Paris-Saclay** (CMAP).
+I'm **Jean-Baptiste (JB) Bobant**, a final-year CS engineering student at **CentraleSupélec**, currently completing a double degree with the **M2 Mathematics for Life Sciences** at **École Polytechnique / Université Paris-Saclay** (CMAP).
 
 I work at the intersection of **machine learning, mathematics and biology**, with a focus on graph learning, transformers and computational biology for health and drug discovery.
 
